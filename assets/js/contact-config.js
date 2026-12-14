@@ -1,0 +1,1 @@
+window.VERONICA_CONTACT={phone:'+525538872342',whatsapp:'525538872342',email:'verosanflores0106@gmail.com',message:'Hola Veronica, me gustaría recibir más información sobre tus servicios de orientación y asistencia médica.'};
